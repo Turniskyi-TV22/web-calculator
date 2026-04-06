@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="/static/js/script.js" defer></script>
+    <title>Lab1</title>
+</head>
+<body class="">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4 shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="/">Головна</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="target" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/lab/1/task/1">Завдання 1</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="/lab/1/task/2">Завдання 2</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container text-center mt-5">
+        <h1>Практична робота №1</h1>
+        <div class="my-2"><h2>Завдання 1</h2></div>
+        <form id="lab1Task1Form" data-api="/api/calc/lab/1/task/1" data-result="task1Result" class="mx-auto text-start bg-white p-4 border rounded shadow-sm" style="max-width: 400px;" >  
+            <div class=" row mb-3">
+                <div class="col-2"><label class="form-label">H<sup>P</sup></label></div>
+                <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть водень" name="Hp" required></div>
+            </div>
+            <div class=" row mb-3">
+                <div class="col-2"><label class="form-label">C<sup>P</sup></label></div>
+                <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть вуглець" name="Cp" required></div>
+            </div>
+            <div class=" row mb-3">
+                <div class="col-2"><label class="form-label">S<sup>P</sup></label></div>
+                <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть сірка" name="Sp" required></div>
+            </div>
+            <div class=" row mb-3">
+                <div class="col-2"><label class="form-label">N<sup>P</sup></label></div>
+                <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть азот" name="Np" required></div>
+            </div>
+            <div class=" row mb-3">
+                <div class="col-2"><label class="form-label">O<sup>P</sup></label></div>
+                <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть кисень" name="Op" required></div>
+            </div>
+            <div class=" row mb-3">
+                <div class="col-2"><label class="form-label">W<sup>P</sup></label></div>
+                <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть волога" name="Wp" required></div>
+            </div>
+            <div class=" row mb-3">
+                <div class="col-2"><label class="form-label">A<sup>P</sup></label></div>
+                <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть зола" name="Ap" required></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Обрахувати</button>
+        </form>
+        
+        <div id="task1Result"></div>
+    </div>
+</body>
+</html>

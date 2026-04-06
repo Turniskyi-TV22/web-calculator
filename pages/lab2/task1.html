@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" href="/static/css/style.css">
+    <script src="/static/js/script.js" defer></script>
+    <title>Lab2</title>
+</head>
+<body class="">
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark mb-4 shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="/">Головна</a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-toggle="target" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="/lab/2/task/1">Завдання 1</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+
+    <div class="container text-center mt-5">
+        <h1>Практична робота №2</h1>
+        <div class="my-2"><h2>Завдання 1</h2></div>
+        <form id="lab2Task1Form" data-api="/api/calc/lab/2/task/1" data-result="task2Result" class=" row mx-auto text-start bg-white p-4 border rounded shadow-sm" style="max-width: 800px;" >  
+            <div class="col-4">
+                <div class="row mx-auto text-center mb-2"><h3>Вугілля</h3></div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">B<sub>вуг</sub></label></div>
+                    <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть дані" name="B_coal" required></div>
+                </div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">Q<sup>r</sup><sub>i</sub></label></div>
+                    <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть дані" name="Q_coal" required></div>
+                </div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">а<sub>вин</sub></label></div>
+                    <div class="col">
+                        <select class="form-select" name="awin_coal" required>
+                            <option value="" disabled selected>Оберіть тип котла</option>
+                            <option value="0.95">З твердим (сухим) шлаковидаленням (0.95)</option>
+                            <option value="0.80">Відкрита топка з рідким шлаковидаленням (0.80) - Контрольний</option>
+                            <option value="0.70">Напіввідкрита топка з рідким шлаковидаленням (0.70)</option>
+                            <option value="0.55">Двокамерна: з вертикальним передтопком (0.55)</option>
+                            <option value="0.30">Двокамерна: горизонтальна циклонна (0.30)</option>
+                            <option value="0.15">З циркулюючим киплячим шаром (0.15)</option>
+                            <option value="0.50">З бульбашковим киплячим шаром (0.50)</option>
+                            <option value="0.20">З нерухомим шаром (0.20)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">А<sup>r</sup></label></div>
+                    <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть дані" name="A_coal" required></div>
+                </div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">Г<sub>вин</sub></label></div>
+                    <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть дані" name="Gwin_coal" required></div>
+                </div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">n<sub>зу</sub></label></div>
+                    <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть дані" name="n_coal" required></div>
+                </div>
+            </div>
+
+            <div class="col-4">
+                <div class="row mx-auto text-center mb-2"><h3>Мазут</h3></div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">B<sub>маз</sub></label></div>
+                    <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть дані" name="B_mazut" required></div>
+                </div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">Q<sup>r</sup><sub>i</sub></label></div>
+                    <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть дані" name="Q_mazut" required></div>
+                </div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">а<sub>вин</sub></label></div>
+                    <div class="col">
+                        <select class="form-select text-muted" name="awin_mazut" style="pointer-events: none; background-color: #e9ecef;" tabindex="-1">
+                            <option value="1" selected>Для всіх типів котлів (1.00)</option>
+                        </select>
+                    </div>
+                </div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">А<sup>r</sup></label></div>
+                    <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть дані" name="A_mazut" required></div>
+                </div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">n<sub>зу</sub></label></div>
+                    <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть дані" name="n_mazut" required></div>
+                </div>
+            </div>
+
+           <div class="col-4">
+                <div class="row mx-auto text-center mb-2"><h3>Газ</h3></div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">B<sub>газ</sub></label></div>
+                    <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть дані" name="B_gas" required></div>
+                </div>
+                <div class=" row mb-3">
+                    <div class="col-2"><label class="form-label">Q<sup>r</sup><sub>i</sub></label></div>
+                    <div class="col"><input type="number" step="any" class="form-control" placeholder="Введіть дані" name="Q_gas" required></div>
+                </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Обрахувати</button>
+        </form>
+        
+        <div id="task2Result"></div>
+    </div>
+</body>
+</html>
